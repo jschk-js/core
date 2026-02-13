@@ -49,3 +49,7 @@ docs/license.md
 docs/.vuepress/components/Contributors/
 docs/packages/*
 !docs/packages/README.md
+
+# local agent/tooling artifacts
+.pi/
+AGENTS.md
